@@ -12,6 +12,13 @@ dist
 dist-ssr
 *.local
 
+# Frontend específico
+dist/
+node_modules/
+.env
+.env.local
+*.log
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

@@ -1,5 +1,6 @@
-.env
+# Backend específico
+dist/
 node_modules/
-package-lock.json
-.DS_Store
-dist
+.env
+uploads/
+*.log
